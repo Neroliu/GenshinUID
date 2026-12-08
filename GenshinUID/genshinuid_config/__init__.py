@@ -128,24 +128,33 @@ async def send_config_ev(bot: Bot, ev: Event):
 # 开启 自动签到 和 推送树脂提醒 功能
 @sv_self_config.on_prefix(
     ("开启", "关闭"),
-    to_ai="""开启或关闭原神的各项推送和自动功能
+    to_ai="""开启或关闭原神的每日自动签到、自动米游币及各项推送开关（定时自动任务订阅，非一次性立即签到）
 
-    当用户说"开启体力推送"、"关闭自动签到"、"开启宝钱推送"时调用。
-    需要用户已绑定UID和Cookie。操作结果以文字形式返回。
+    当用户说"帮我加入自动签到"、"开启自动签到"、"开启自动米游币"、"关闭自动签到"、"开启体力推送"、"开启宝钱推送"时调用。
+    需要用户已绑定UID和Cookie；操作结果以文字形式返回。
 
     Args:
         text: 功能名称，可选值：
+              - "自动签到"：每日定时自动米游社原神签到
+              - "自动米游币"：每日定时自动获取米游币
               - "体力"/"体力推送"：树脂满时提醒
               - "宝钱"/"宝钱推送"：洞天宝钱满时提醒
               - "派遣"/"派遣推送"：派遣完成时提醒
               - "质变仪"/"质变仪推送"：参量质变仪可用时提醒
-              - "自动签到"：每日自动米游社签到
-              - "自动米游币"：每日自动获取米游币
               - "推送"：推送总开关
               - "日常检查"：每日零点检查日常完成情况
               - "活动提醒"：活动即将结束时提醒
               - "邮箱提醒"：体力溢出改走邮箱。可不带邮箱（默认 QQ 号@qq.com），也可指定，例如 开启邮箱提醒 a@b.c
+        command: 操作动作，可选 "开启" 或 "关闭"（默认 "开启"）
     """,
+    covers=[
+        "开启原神自动签到",
+        "关闭原神自动签到",
+        "加入每日自动签到",
+        "开启自动米游币",
+        "开关原神推送提醒",
+    ],
+    aliases=["原神·自动签到开关", "原神·每日自动签到订阅", "米游社·自动签到设置"],
 )
 async def open_switch_func(bot: Bot, ev: Event):
     SPECIAL_TASK, _extract, _default, is_email_remind_text = _remind()
@@ -153,14 +162,24 @@ async def open_switch_func(bot: Bot, ev: Event):
         return await _switch_special_remind(bot, ev)
 
     user_id = ev.user_id
-    config_name = ev.text
+    config_name = ev.text.strip()
+    for prefix in ("开启", "关闭", "原神", "米游社", "每日", "每天"):
+        if config_name.startswith(prefix):
+            config_name = config_name[len(prefix) :].strip()
+    if config_name.endswith("功能"):
+        config_name = config_name[:-2].strip()
+    if config_name in ("签到", "自动米游社签到", "米游社自动签到"):
+        config_name = "自动签到"
+    elif config_name in ("米游币", "自动获取米游币", "米游社米游币"):
+        config_name = "自动米游币"
     if config_name.startswith(("体力", "宝钱", "派遣", "质变仪")):
         config_name = config_name.replace("推送", "")
 
     if config_name not in PRIV_MAP:
         return await bot.send(f"🔨 [原神服务]\n❌ 请输入正确的功能名称...\n🚩 例如: {P}开启自动签到")
 
-    logger.info(t("log.genshinuid.user_id_p0_p1_512ea1", user_id=user_id, p0=ev.command[2:], p1=ev.text))
+    action_label = "开启" if "开启" in ev.command else ("关闭" if "关闭" in ev.command else ev.command[2:])
+    logger.info(t("log.genshinuid.user_id_p0_p1_512ea1", user_id=user_id, p0=action_label, p1=config_name))
 
     uid = await GsBind.get_uid_by_game(ev.user_id, ev.bot_id)
     if uid is None:
