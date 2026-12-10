@@ -9,6 +9,7 @@ from pathlib import Path
 # import httpx
 
 sys.path.append(str(Path(__file__).parents[2]))
+sys.path.append(str(Path(__file__).parents[3] / "core_mihoyo"))
 sys.path.append(str(Path(__file__).parents[5]))
 __package__ = "GenshinUID.tools"
 from ..utils.ambr_to_minigg import convert_ambr_to_talent  # noqa: E402

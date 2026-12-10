@@ -1,9 +1,9 @@
 from typing import Dict, List, Tuple
 
 from PIL import Image, ImageDraw
+from core_mihoyo.mys.models import Offering, IndexData
 
 from gsuid_core.utils.image.convert import convert_img
-from gsuid_core.utils.api.mys.models import Offering, IndexData
 from gsuid_core.ai_core.trigger_bridge import ai_return
 from gsuid_core.utils.download_resource.download_image import get_image
 

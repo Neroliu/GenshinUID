@@ -2,10 +2,10 @@ from typing import Union
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error
 
 from gsuid_core.models import Event
 from gsuid_core.utils.cache import gs_cache
-from gsuid_core.utils.error_reply import get_error
 from gsuid_core.utils.image.convert import convert_img
 from gsuid_core.ai_core.trigger_bridge import ai_return
 

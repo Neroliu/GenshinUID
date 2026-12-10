@@ -1,10 +1,11 @@
 from typing import List
 
+from core_mihoyo.mys.models import Act
+
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.segment import MessageSegment
 from gsuid_core.subscribe import gs_subscribe
-from gsuid_core.utils.api.mys.models import Act
 
 from ..utils.message import PREFIX
 from ..utils.mys_api import mys_api

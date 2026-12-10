@@ -11,16 +11,16 @@ from collections.abc import Mapping, Callable, Awaitable
 
 import aiofiles
 from httpx import AsyncClient
-
-from gsuid_core.utils.api.utils import _HEADER
-from gsuid_core.utils.api.ambr.api import AMBR_BASE_URL
-from gsuid_core.utils.api.ambr.request import (
+from core_mihoyo.thirdparty_api.ambr.api import AMBR_BASE_URL
+from core_mihoyo.thirdparty_api.ambr.request import (
     get_ambr_char_data,
     get_ambr_weapon_data,
     get_ambr_monster_data,
     get_ambr_monster_list,
     get_ambr_reliquary_data,
 )
+
+from gsuid_core.utils.api.utils import _HEADER
 
 from ..utils.ambr_to_minigg import PROP_MAP, ELEMENT_MAP, WEAPON_TYPE
 from ..utils.map.grow_curve import GROW_CURVE_LIST, WEAPON_GROW_CURVE

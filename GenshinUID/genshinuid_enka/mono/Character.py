@@ -2,14 +2,15 @@ import re
 from copy import deepcopy
 from typing import Dict, List, Tuple, Optional
 
+from core_mihoyo.thirdparty_api.minigg.request import (
+    get_weapon_info,
+    get_weapon_stats,
+)
+
 from gsuid_core.i18n import t
 
 # from httpx import ConnectTimeout
 from gsuid_core.logger import logger
-from gsuid_core.utils.api.minigg.request import (
-    get_weapon_info,
-    get_weapon_stats,
-)
 
 from .Power import sp_prop
 from ..etc.MAP_PATH import ActionMAP, char_action, avatarName2SkillAdd

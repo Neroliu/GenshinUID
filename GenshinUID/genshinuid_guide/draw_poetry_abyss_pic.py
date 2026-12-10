@@ -3,8 +3,8 @@ from pathlib import Path
 from datetime import datetime
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error
 
-from gsuid_core.utils.error_reply import get_error
 from gsuid_core.utils.image.convert import convert_img
 
 from ..utils.map.name_covert import avatar_id_to_name

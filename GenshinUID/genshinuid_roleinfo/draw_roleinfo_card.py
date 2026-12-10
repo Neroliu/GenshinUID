@@ -1,7 +1,8 @@
 from typing import Union
 
+from core_mihoyo.mys.models import IndexData, MihoyoAvatar
+
 from gsuid_core.models import Event
-from gsuid_core.utils.api.mys.models import IndexData, MihoyoAvatar
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from .draw_all_char import _load_char_datas, _prepare_char_datas

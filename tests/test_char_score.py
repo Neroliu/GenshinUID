@@ -1,8 +1,7 @@
 from __future__ import annotations
 
 from char_score import CHAR_SCORE_FLOOR, pool_factor, char_build_score, char_total_score
-
-from gsuid_core.utils.api.mys.models import MihoyoAvatar, MihoyoWeapon, ReliquarySet, MihoyoReliquary
+from core_mihoyo.mys.models import MihoyoAvatar, MihoyoWeapon, ReliquarySet, MihoyoReliquary
 
 
 def _weapon(*, rarity: int, level: int, affix: int) -> MihoyoWeapon:

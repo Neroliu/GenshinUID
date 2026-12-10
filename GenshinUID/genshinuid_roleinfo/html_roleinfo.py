@@ -7,11 +7,11 @@ from io import BytesIO
 from pathlib import Path
 
 from PIL import Image
+from core_mihoyo.mys.models import Stats, Offering, IndexData, MihoyoAvatar, WorldExploration
 
 from gsuid_core.pool import to_thread
 from gsuid_core.utils.html_render import _ensure_renderer, render_html_to_bytes
 from gsuid_core.utils.image.convert import convert_img
-from gsuid_core.utils.api.mys.models import Stats, Offering, IndexData, MihoyoAvatar, WorldExploration
 from gsuid_core.utils.download_resource.download_image import get_image
 
 from .char_score import CHAR_SCORE_FLOOR, char_total_score

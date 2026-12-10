@@ -5,8 +5,9 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from core_mihoyo.api import GsBind
+
 from gsuid_core.models import Event
-from gsuid_core.utils.database.models import GsBind
 
 from ..utils.convert import is_genshin_uid
 from ..utils.map.GS_MAP_PATH import avatarName2Weapon

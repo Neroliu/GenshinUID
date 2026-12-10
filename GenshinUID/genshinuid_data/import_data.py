@@ -1,7 +1,7 @@
 import json
 import asyncio
 
-from gsuid_core.utils.database.models import GsBind, GsUser
+from core_mihoyo.api import GsBind, GsUser
 
 from ..utils.resource.RESOURCE_PATH import MAIN_PATH
 

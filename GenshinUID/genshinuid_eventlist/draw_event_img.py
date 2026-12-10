@@ -7,9 +7,9 @@ from pathlib import Path
 import aiofiles
 from PIL import Image, ImageDraw
 from httpx import get
+from core_mihoyo.thirdparty_api.ambr.request import get_ambr_event_info
 
 from gsuid_core.ai_core.trigger_bridge import ai_return
-from gsuid_core.utils.api.ambr.request import get_ambr_event_info
 
 from ..version import Genshin_version
 from ..utils.image.convert import convert_img

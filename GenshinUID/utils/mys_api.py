@@ -1,8 +1,7 @@
 from typing import Union
 
-from gsuid_core.utils.api.mys_api import _MysApi
-from gsuid_core.utils.error_reply import get_error_img
-from gsuid_core.utils.api.mys.models import IndexData
+from core_mihoyo.api import _MysApi, get_error_img
+from core_mihoyo.mys.models import IndexData
 
 mys_api = _MysApi()
 

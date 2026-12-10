@@ -4,12 +4,12 @@ from urllib.parse import quote
 import httpx
 import aiofiles
 from urllib3 import encode_multipart_formdata
+from core_mihoyo.api import get_error_img
+from core_mihoyo.mys.api import GET_GACHA_LOG
+from core_mihoyo.mys.base_request import RECOGNIZE_SERVER
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.api.mys.api import GET_GACHA_LOG
-from gsuid_core.utils.error_reply import get_error_img
-from gsuid_core.utils.api.mys.base_request import RECOGNIZE_SERVER
 
 from ..utils.mys_api import mys_api
 from .export_and_import import export_gachalogs, import_gachalogs

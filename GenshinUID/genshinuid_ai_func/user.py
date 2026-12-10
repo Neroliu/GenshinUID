@@ -6,14 +6,13 @@ from typing import Mapping, Optional
 from dataclasses import dataclass
 
 from pydantic_ai import RunContext
+from core_mihoyo.api import UID_HINT, CHAR_HINT, GsBind
+from core_mihoyo.mys.models import MihoyoAvatar
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.ai_core.models import ToolContext
 from gsuid_core.ai_core.register import ai_tools
-from gsuid_core.utils.error_reply import UID_HINT, CHAR_HINT
-from gsuid_core.utils.api.mys.models import MihoyoAvatar
-from gsuid_core.utils.database.models import GsBind
 
 from ._common import (
     pct,

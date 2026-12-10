@@ -3,10 +3,10 @@ from typing import Union
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.thirdparty_api.ambr.request import get_ambr_icon
 
 from gsuid_core.utils.image.convert import convert_img
 from gsuid_core.ai_core.trigger_bridge import ai_return
-from gsuid_core.utils.api.ambr.request import get_ambr_icon
 
 from .get_daily_data import generate_daily_data
 from ..utils.map.name_covert import name_to_avatar_id

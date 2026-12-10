@@ -2,10 +2,10 @@ import math
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error_img
+from core_mihoyo.mys.models import IndexData, MihoyoAvatar
 
-from gsuid_core.utils.error_reply import get_error_img
 from gsuid_core.utils.image.convert import convert_img
-from gsuid_core.utils.api.mys.models import IndexData, MihoyoAvatar
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from .char_score import char_total_score

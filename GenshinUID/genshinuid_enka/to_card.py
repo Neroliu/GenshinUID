@@ -3,10 +3,10 @@ from typing import Dict, List, Tuple, Union, Optional
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.thirdparty_api.enka.models import EnkaData
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.api.enka.models import EnkaData
 
 from .to_data import enka_to_dict
 from ..utils.image.convert import convert_img

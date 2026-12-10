@@ -1,11 +1,12 @@
 import re
 from typing import Tuple, Union, Optional, overload
 
+from core_mihoyo.api import GsBind
+
 from gsuid_core.bot import Bot
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.models import Event
-from gsuid_core.utils.database.models import GsBind
 
 UID_LEN_MIN = 9
 UID_LEN_MAX = 10

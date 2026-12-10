@@ -4,9 +4,9 @@ from pathlib import Path
 
 import aiofiles
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error
 
 from gsuid_core.models import Event
-from gsuid_core.utils.error_reply import get_error
 
 from ..utils.mys_api import mys_api, get_base_data
 from .mono.Character import Character

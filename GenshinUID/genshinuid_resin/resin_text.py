@@ -1,9 +1,10 @@
 import math
 from typing import List, Union
 
+from core_mihoyo.api import get_error_img
+
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.error_reply import get_error_img
 
 from ..utils.mys_api import mys_api
 from ..utils.map.name_covert import avatar_id_to_name, enName_to_avatarId

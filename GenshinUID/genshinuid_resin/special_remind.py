@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from typing import Dict, Tuple, Optional
+from typing import Dict, Tuple, Optional, Protocol, TypedDict, runtime_checkable
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
@@ -47,15 +47,33 @@ async def get_special_email_map() -> Dict[str, str]:
     return result
 
 
+class _MailSendResult(TypedDict):
+    ok: bool
+    message: str
+
+
+@runtime_checkable
+class _MailApi(Protocol):
+    async def send(self, *, to: str, subject: str, body: str) -> _MailSendResult: ...
+
+
+def _resolve_mail_api() -> _MailApi | None:
+    # 商店克隆目录名为 GsMail、provides 为 mail，本地开发目录可能为 gscore_mail
+    for key in ("mail", "GsMail", "gscore_mail"):
+        mod = import_api(key)
+        if mod is not None and isinstance(mod, _MailApi):
+            return mod
+    return None
+
+
 async def send_resin_special_mail(email: str, uid: str, current: int, threshold: str) -> bool:
     subject, body = compose_resin_mail(uid, current, threshold)
-    # 顶层 import 会让没装 gscore_mail 的用户整包加载失败
-    if import_api("gscore_mail") is None:
+    mail_api = _resolve_mail_api()
+    if mail_api is None:
         logger.warning(t("log.genshinuid.mail_plugin_missing"))
         return False
-    from gscore_mail.api import send
 
-    result = await send(to=email, subject=subject, body=body)
+    result = await mail_api.send(to=email, subject=subject, body=body)
     if result["ok"]:
         logger.info(t("log.genshinuid.mail_sent", uid=uid, email=email, current=current))
         return True

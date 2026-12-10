@@ -2,6 +2,8 @@
   "include": ["GenshinUID"],
   "extraPaths": [
     "../../../",
+    "../core_mihoyo",
+    "../GsMail",
     "../gscore_mail"
   ],
   "pythonVersion": "3.10",

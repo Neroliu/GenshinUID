@@ -1,7 +1,8 @@
 from typing import Optional
 
+from core_mihoyo.api import GsUser
+
 from gsuid_core.subscribe import gs_subscribe
-from gsuid_core.utils.database.models import GsUser
 
 from .get_mihoyo_bbs_coin import MihoyoBBSCoin
 from ..genshinuid_config.gs_config import gsconfig

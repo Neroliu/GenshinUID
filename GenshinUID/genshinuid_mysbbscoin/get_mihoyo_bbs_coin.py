@@ -6,10 +6,8 @@ from typing import Dict, Literal, Optional
 
 import httpx
 from httpx import AsyncClient
-
-from gsuid_core.i18n import t
-from gsuid_core.logger import logger
-from gsuid_core.utils.api.mys.api import (
+from core_mihoyo.api import GsUser
+from core_mihoyo.mys.api import (
     BBS_LIKE,
     BBS_LIST,
     BBS_SIGN,
@@ -17,13 +15,15 @@ from gsuid_core.utils.api.mys.api import (
     BBS_TASKS,
     BBS_DETAIL,
 )
-from gsuid_core.utils.api.mys.tools import (
+from core_mihoyo.mys.tools import (
     random_hex,
     mys_version,
     get_ds_token,
     get_web_ds_token,
 )
-from gsuid_core.utils.database.models import GsUser
+
+from gsuid_core.i18n import t
+from gsuid_core.logger import logger
 
 from ..utils.mys_api import mys_api
 

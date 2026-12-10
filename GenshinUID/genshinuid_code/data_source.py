@@ -5,8 +5,7 @@ from typing import List, Union, Literal
 from datetime import datetime, timezone, timedelta
 
 from httpx import AsyncClient
-
-from gsuid_core.utils.api.mys.api import BBS_URL
+from core_mihoyo.mys.api import BBS_URL
 
 TZ = timezone(timedelta(hours=8))
 

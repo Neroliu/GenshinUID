@@ -1,3 +1,5 @@
+from core_mihoyo.api import GsBind, sign_in
+
 from gsuid_core.sv import SV
 from gsuid_core.aps import scheduler
 from gsuid_core.bot import Bot
@@ -5,8 +7,6 @@ from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.models import Event
 from gsuid_core.subscribe import gs_subscribe
-from gsuid_core.utils.sign.sign import sign_in
-from gsuid_core.utils.database.models import GsBind
 
 from ..utils.message import UID_HINT
 from ..genshinuid_config.gs_config import gsconfig

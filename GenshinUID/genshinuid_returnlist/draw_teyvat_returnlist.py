@@ -2,8 +2,8 @@ from typing import Union, Literal
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error
 
-from gsuid_core.utils.error_reply import get_error
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from ..version import Genshin_version

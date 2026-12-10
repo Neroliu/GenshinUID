@@ -1,5 +1,6 @@
+from core_mihoyo.api import GsBind, GsUser
+
 from gsuid_core.status.plugin_status import register_status
-from gsuid_core.utils.database.models import GsBind, GsUser
 
 from ..utils.image.image_tools import get_ICON
 

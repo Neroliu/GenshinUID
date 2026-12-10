@@ -17,3 +17,11 @@ Homepage = "https://github.com/KimigaiiWuyi/GenshinUID/tree/v4"
 Repository = "https://github.com/KimigaiiWuyi/GenshinUID"
 Documentation = "https://github.com/KimigaiiWuyi/GenshinUID/wiki"
 "Bug Tracker" = "https://github.com/KimigaiiWuyi/GenshinUID/issues"
+
+[tool.gsuid]
+require_plugins = [
+    { id = "core_mihoyo", min_version = "0.1.0", reason = "提供米游社 API、账号与推送数据表、每日签到及第三方原神数据站接口" },
+]
+recommend_plugins = [
+    { id = "GsMail", reason = "未安装时仅无法使用树脂溢出邮箱特别提醒功能，其余查询与推送不受影响" },
+]

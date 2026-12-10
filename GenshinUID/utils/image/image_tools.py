@@ -7,9 +7,9 @@ from pathlib import Path
 import httpx
 from PIL import Image, ImageOps, ImageDraw, ImageFont, ImageFilter
 from httpx import get
+from core_mihoyo.mys.models import IndexData
 
 from gsuid_core.models import Event
-from gsuid_core.utils.api.mys.models import IndexData
 from gsuid_core.utils.image.image_tools import get_avatar_with_ring
 
 from ..fonts.genshin_fonts import gs_font_32, gs_font_36

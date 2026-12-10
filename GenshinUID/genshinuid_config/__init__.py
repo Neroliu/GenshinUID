@@ -1,13 +1,14 @@
 import re
 from typing import Optional
 
+from core_mihoyo.api import GsBind, GsUser
+
 from gsuid_core.sv import SV
 from gsuid_core.bot import Bot
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.models import Event
 from gsuid_core.subscribe import Subscribe, gs_subscribe
-from gsuid_core.utils.database.models import GsBind, GsUser
 
 from ..utils.message import PREFIX as P, UID_HINT
 from .draw_config_card import draw_config_img

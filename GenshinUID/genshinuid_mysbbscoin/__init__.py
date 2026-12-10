@@ -1,13 +1,14 @@
 import random
 import asyncio
 
+from core_mihoyo.api import GsBind, GsUser
+
 from gsuid_core.sv import SV
 from gsuid_core.aps import scheduler
 from gsuid_core.bot import Bot
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.models import Event
-from gsuid_core.utils.database.models import GsBind, GsUser
 
 from .daily_get import mihoyo_coin, all_daily_mihoyo_bbs_coin
 from ..utils.message import UID_HINT

@@ -2,7 +2,7 @@ import time
 from typing import Dict, Literal, Optional
 from datetime import datetime, timedelta
 
-from gsuid_core.utils.api.ambr.request import (
+from core_mihoyo.thirdparty_api.ambr.request import (
     get_all_upgrade,
     get_ambr_daily_data,
 )

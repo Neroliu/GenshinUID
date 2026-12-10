@@ -1,6 +1,6 @@
 from typing import Union
 
-from gsuid_core.utils.error_reply import get_error_img
+from core_mihoyo.api import get_error_img
 
 from ..utils.mys_api import mys_api
 

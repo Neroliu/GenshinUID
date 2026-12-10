@@ -7,11 +7,11 @@ from typing import Dict, List, Union, Literal, Optional
 
 import aiofiles
 from httpx import ReadTimeout
+from core_mihoyo.thirdparty_api.enka.models import EnkaData
+from core_mihoyo.thirdparty_api.enka.request import get_enka_info
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.api.enka.models import EnkaData
-from gsuid_core.utils.api.enka.request import get_enka_info
 
 from .draw_normal import get_artifact_score_data
 from .akasha_store import dump_akasha_sides
@@ -35,7 +35,7 @@ from ..utils.map.GS_MAP_PATH import (
 from ..genshinuid_config.gs_config import gsconfig
 from ..utils.resource.RESOURCE_PATH import PLAYER_PATH
 
-# from gsuid_core.utils.api.minigg.request import get_weapon_info
+# from core_mihoyo.thirdparty_api.minigg.request import get_weapon_info
 
 
 PROP_ATTR_MAP = {

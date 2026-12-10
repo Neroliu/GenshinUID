@@ -4,12 +4,12 @@ from typing import Union, Optional
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error_img
+from core_mihoyo.mys.models import AbyssBattleAvatar
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.models import Event
-from gsuid_core.utils.error_reply import get_error_img
-from gsuid_core.utils.api.mys.models import AbyssBattleAvatar
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from ..utils.colors import (

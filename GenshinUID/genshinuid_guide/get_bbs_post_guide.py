@@ -1,8 +1,8 @@
+from core_mihoyo.api import get_error, get_post_img
+
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
 from gsuid_core.utils.cache import gs_cache
-from gsuid_core.utils.error_reply import get_error
-from gsuid_core.utils.image.mys.bbs import get_post_img
 
 from ..utils.mys_api import mys_api
 

@@ -3,10 +3,10 @@ from typing import Union, Sequence
 from pathlib import Path
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import GsBind, GsUser
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.database.models import GsBind, GsUser
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from .gs_config import gsconfig

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from gsuid_core.utils.api.mys.models import MihoyoAvatar, MihoyoReliquary
+from core_mihoyo.mys.models import MihoyoAvatar, MihoyoReliquary
 
 # 综合分低于此值的卡片压暗；排序与亮暗都看综合分
 CHAR_SCORE_FLOOR = 40.0

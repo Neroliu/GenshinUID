@@ -2,9 +2,8 @@ from typing import Union
 from pathlib import Path
 
 import aiofiles
-
-from gsuid_core.utils.api.minigg.request import get_map_data
-from gsuid_core.utils.api.minigg.exception import MiniggNotFoundError
+from core_mihoyo.thirdparty_api.minigg.request import get_map_data
+from core_mihoyo.thirdparty_api.minigg.exception import MiniggNotFoundError
 
 MAP_DATA = Path(__file__).parent / "map_data"
 

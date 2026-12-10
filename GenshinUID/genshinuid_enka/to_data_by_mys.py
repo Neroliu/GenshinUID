@@ -3,9 +3,9 @@ from typing import Dict, List, Tuple, Union
 from datetime import datetime
 
 import aiofiles
+from core_mihoyo.api import get_error
 
 from gsuid_core.utils.cache import CACHE
-from gsuid_core.utils.error_reply import get_error
 
 from .to_card import pic_500, draw_enka_card
 from .to_data import _restore_cv_data

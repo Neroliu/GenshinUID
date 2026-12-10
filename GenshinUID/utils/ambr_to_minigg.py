@@ -4,14 +4,14 @@ from typing import List, Union, Optional, TypedDict, cast
 from pathlib import Path
 
 import aiofiles
-
-from gsuid_core.i18n import t
-from gsuid_core.logger import logger
-from gsuid_core.utils.api.ambr.request import (
+from core_mihoyo.thirdparty_api.ambr.request import (
     get_ambr_char_data,
     get_ambr_weapon_data,
 )
-from gsuid_core.utils.api.minigg.models import CharacterTalents
+from core_mihoyo.thirdparty_api.minigg.models import CharacterTalents
+
+from gsuid_core.i18n import t
+from gsuid_core.logger import logger
 
 from .map.grow_curve import GROW_CURVE_LIST, WEAPON_GROW_CURVE
 from ..utils.resource.RESOURCE_PATH import CHAR_DATA_PATH, WEAPON_DATA_PATH

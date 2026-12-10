@@ -6,6 +6,7 @@ from pathlib import Path
 import httpx
 
 sys.path.append(str(Path(__file__).parents[5]))
+sys.path.append(str(Path(__file__).parents[3] / "core_mihoyo"))
 sys.path.append(str(Path(__file__).parents[2]))
 
 __package__ = "GenshinUID.tools"
@@ -30,7 +31,7 @@ from GenshinUID.utils.map.GS_MAP_PATH import (  # noqa: E402
     avatarName2Weapon_fileName,
     avatarName2Element_fileName,
 )
-from gsuid_core.utils.api.ambr.request import (  # noqa: E402
+from core_mihoyo.thirdparty_api.ambr.request import (  # noqa: E402
     get_ambr_char_list,
     get_ambr_weapon_list,
     get_ambr_monster_data,
@@ -41,7 +42,7 @@ from gsuid_core.utils.api.ambr.request import (  # noqa: E402
 from GenshinUID.utils.resource.RESOURCE_PATH import REL_DATA_PATH, CHAR_DATA_PATH, WEAPON_DATA_PATH, MONSTER_DATA_PATH
 
 """
-from gsuid_core.utils.api.hakush.request import (  # noqa: E402
+from core_mihoyo.thirdparty_api.hakush.request import (  # noqa: E402
     get_hakush_char_list,
     get_hakush_weapon_list,
 )

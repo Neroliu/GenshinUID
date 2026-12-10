@@ -3,10 +3,10 @@ from pathlib import Path
 from datetime import datetime
 
 from PIL import Image, ImageDraw
+from core_mihoyo.api import get_error
+from core_mihoyo.mys.models import RoundData
 
 from gsuid_core.models import Event
-from gsuid_core.utils.error_reply import get_error
-from gsuid_core.utils.api.mys.models import RoundData
 from gsuid_core.ai_core.trigger_bridge import ai_return
 from gsuid_core.utils.image.image_tools import get_avatar_with_ring
 

@@ -1,9 +1,10 @@
+from core_mihoyo.api import GsBind
+
 from gsuid_core.sv import SV
 from gsuid_core.bot import Bot
 from gsuid_core.i18n import t
 from gsuid_core.models import Event
 from gsuid_core.segment import MessageSegment
-from gsuid_core.utils.database.models import GsBind
 
 from ..utils.convert import is_genshin_uid
 from ..utils.message import GButton as Button, send_diff_msg

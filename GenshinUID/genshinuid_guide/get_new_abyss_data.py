@@ -7,9 +7,9 @@ from pathlib import Path
 import httpx
 import aiofiles
 from PIL import Image, ImageDraw
+from core_mihoyo.thirdparty_api.ambr.request import get_ambr_icon
 
 from gsuid_core.utils.image.convert import convert_img
-from gsuid_core.utils.api.ambr.request import get_ambr_icon
 from gsuid_core.utils.image.image_tools import get_color_bg
 
 from ..version import Genshin_version

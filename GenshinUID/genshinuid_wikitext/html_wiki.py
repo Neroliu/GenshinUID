@@ -11,12 +11,12 @@ from pathlib import Path
 
 from PIL import Image
 from httpx import AsyncClient
+from core_mihoyo.thirdparty_api.ambr.api import AMBR_ICON_URL
+from core_mihoyo.thirdparty_api.ambr.request import get_ambr_icon
 
 from gsuid_core.pool import to_thread
 from gsuid_core.utils.html_render import _ensure_renderer, render_html_to_bytes
-from gsuid_core.utils.api.ambr.api import AMBR_ICON_URL
 from gsuid_core.ai_core.trigger_bridge import ai_return
-from gsuid_core.utils.api.ambr.request import get_ambr_icon
 
 from .wiki_data import (
     CharWiki,

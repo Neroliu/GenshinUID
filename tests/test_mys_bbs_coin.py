@@ -8,8 +8,7 @@ from typing import Dict, List, Tuple, Literal, Optional
 from pathlib import Path
 
 import pytest
-
-from gsuid_core.utils.database.models import GsUser
+from core_mihoyo.api import GsUser
 
 _PLUGIN_ROOT = Path(__file__).resolve().parents[1]
 _BBS_DIR = _PLUGIN_ROOT / "GenshinUID" / "genshinuid_mysbbscoin"

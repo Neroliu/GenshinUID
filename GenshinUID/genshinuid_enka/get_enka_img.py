@@ -3,10 +3,10 @@ import json
 from typing import Dict, List, Tuple, Union, Optional, Sequence
 
 from PIL import Image
+from core_mihoyo.api import CHAR_HINT
 
 from gsuid_core.i18n import t
 from gsuid_core.logger import logger
-from gsuid_core.utils.error_reply import CHAR_HINT
 from gsuid_core.ai_core.trigger_bridge import ai_return
 
 from .to_card import draw_enka_card
